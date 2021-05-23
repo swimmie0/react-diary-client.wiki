@@ -1,17 +1,20 @@
-![initial schema](https://user-images.githubusercontent.com/37537202/118406405-ea87bf00-b6b6-11eb-8f30-be197d5ba9bd.png)
+![initial schema](https://user-images.githubusercontent.com/37537202/119270109-0bf82600-bc36-11eb-91bf-a737b74d1283.png)
 
-
-
-## user
-- id
+# 사용자 user 
+- id : 사용자 식별자
 - name : 사용자 이름
+- email: 사용자 이메일 
 - blogTitle : 블로그 제목
 
-## post
-- id
+# 다이어리 게시글 post
+- id : 글 식별자
 - userId : 사용자 아이디
-- title : 글 제목
 - content : 글 내용
-- isBookmarked : 책갈피 여부
-- isCompleted : 최종제출 여부 (임시저장 기능용)
 - createdAt : 제출 시각
+- moodId : 감정 테마 식별자
+- isCompleted : 최종제출 여부 (임시저장 기능용 미정)
+
+# 감정 테마 mood 
+- id: 테마 식별자
+- type: 테마 내용 ('happy', 'soso', 'sad')
+
