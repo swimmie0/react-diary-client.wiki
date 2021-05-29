@@ -65,16 +65,14 @@ GET /api/posts/:id
 ### Response
 
 ```json
-[
-  {
-    "id": 1,
-    "userId": 11,
-    "content": "오늘의일기",
-    "isCompleted": 1,
-    "createdAt": "2021-05-17T15:43:35.000Z",
-    "moodId": 1
-  }
-]
+{
+  "id": 1,
+  "userId": 11,
+  "content": "오늘의일기",
+  "isCompleted": 1,
+  "createdAt": "2021-05-17T15:43:35.000Z",
+  "moodId": 1
+}
 ```
 
 | Field       | Type    | Description   |
@@ -110,16 +108,14 @@ POST /api/posts
 ### Response
 
 ```json
-[
-  {
-    "id": 1,
-    "userId": 11,
-    "content": "오늘의 일기",
-    "isCompleted": 1,
-    "createdAt": "2021-05-17T15:43:35.000Z",
-    "moodId": 1
-  }
-]
+{
+  "id": 1,
+  "userId": 11,
+  "content": "오늘의 일기",
+  "isCompleted": 1,
+  "createdAt": "2021-05-17T15:43:35.000Z",
+  "moodId": 1
+}
 ```
 
 | Field       | Type    | Description   |
@@ -146,6 +142,7 @@ PATCH /api/posts/:id
 }
 
 ```
+
 | parameter | Description        |
 | --------- | ------------------ |
 | id        | 수정할 다이어리 id |
@@ -158,16 +155,14 @@ PATCH /api/posts/:id
 ### Response
 
 ```json
-[
-  {
-    "id": 1,
-    "userId": 11,
-    "content": "오늘 하루는 조금 바빴다.",
-    "isCompleted": 1,
-    "createdAt": "2021-05-17T15:43:35.000Z",
-    "moodId": 1
-  }
-]
+{
+  "id": 1,
+  "userId": 11,
+  "content": "오늘 하루는 조금 바빴다.",
+  "isCompleted": 1,
+  "createdAt": "2021-05-17T15:43:35.000Z",
+  "moodId": 1
+}
 ```
 
 | Field       | Type    | Description          |
