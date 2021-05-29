@@ -11,10 +11,10 @@
 - userId : 사용자 아이디
 - content : 글 내용
 - createdAt : 제출 시각
-- moodId : 감정 테마 식별자
+- moodId : 기분 테마 식별자
 - isCompleted : 최종제출 여부 (임시저장 기능용 미정)
 
-# 감정 테마 mood 
+# 기분 테마 mood 
 - id: 테마 식별자
 - type: 테마 내용 ('happy', 'soso', 'sad')
 
