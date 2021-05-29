@@ -138,7 +138,7 @@ POST /api/posts
 ### Request
 
 ```
-PATCH /api/posts
+PATCH /api/posts/:id
 
 {
   "content" : "오늘 하루는 조금 바빳다.",
@@ -146,6 +146,9 @@ PATCH /api/posts
 }
 
 ```
+| parameter | Description        |
+| --------- | ------------------ |
+| id        | 수정할 다이어리 id |
 
 | Field   | Type   | Description  | Optional |
 | ------- | ------ | ------------ | -------- |
