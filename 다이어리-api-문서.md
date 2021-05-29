@@ -2,7 +2,7 @@
 
 # 1. 다이어리 목록 조회
 
-#### Request
+### Request
 
 ```js
 GET /api/posts?page={page}
@@ -14,7 +14,7 @@ GET /api/posts?page={page}
 | ----- | ----------- |
 | page  | 페이지 번호 |
 
-#### Response
+### Response
 
 ```json
 [
@@ -50,7 +50,7 @@ GET /api/posts?page={page}
 
 # 2. 다이어리 상세 조회
 
-#### Request
+### Request
 
 ```js
 GET /api/posts/:id
@@ -62,7 +62,7 @@ GET /api/posts/:id
 | --------- | ------------------ |
 | id        | 조회할 다이어리 id |
 
-#### Response
+### Response
 
 ```json
 [
@@ -90,7 +90,7 @@ GET /api/posts/:id
 
 # 3. 다이어리 작성
 
-#### Request
+### Request
 
 ```
 POST /api/posts
@@ -107,7 +107,7 @@ POST /api/posts
 | content | string | 내용         |
 | moodId  | number | 기분 테마 id |
 
-#### Response
+### Response
 
 ```json
 [
@@ -135,7 +135,7 @@ POST /api/posts
 
 # 4. 다이어리 수정
 
-#### Request
+### Request
 
 ```
 PATCH /api/posts
@@ -152,7 +152,7 @@ PATCH /api/posts
 | content | string | 내용         | optional |
 | moodId  | number | 기분 테마 id | optional |
 
-#### Response
+### Response
 
 ```json
 [
@@ -180,7 +180,7 @@ PATCH /api/posts
 
 # 5. 다이어리 삭제
 
-#### Request
+### Request
 
 ```
 DELETE /api/posts/:id
@@ -190,7 +190,7 @@ DELETE /api/posts/:id
 | --------- | ------------------ |
 | id        | 삭제할 다이어리 id |
 
-#### Response
+### Response
 
 ```json
 true
@@ -204,7 +204,7 @@ true
 
 # 6. 다이어리 검색
 
-#### Request
+### Request
 
 ```js
 GET /api/posts/search?keyword={keyword}&page={page}
@@ -218,7 +218,7 @@ GET /api/posts/search?keyword={keyword}&page={page}
 | keyword | 검색 키워드 |
 | page    | 페이지 번호 |
 
-#### Response
+### Response
 
 ```json
 [
@@ -254,7 +254,7 @@ GET /api/posts/search?keyword={keyword}&page={page}
 
 # 7. 기분 테마별 모든 다이어리 조회
 
-#### Request
+### Request
 
 ```js
 GET /api/posts/mood/:id?page={page}
@@ -272,7 +272,7 @@ GET /api/posts/mood/:id?page={page}
 | ----- | ----------- |
 | page  | 페이지 번호 |
 
-#### Response
+### Response
 
 ```json
 [
@@ -302,9 +302,9 @@ GET /api/posts/mood/:id?page={page}
 
 <br></br>
 
-## 8. 월간 기분 테마별 다이어리 개수 조회
+# 8. 월간 기분 테마별 다이어리 개수 조회
 
-#### Request
+### Request
 
 ```js
 GET /api/posts/mood?term={term}
@@ -317,7 +317,7 @@ GET /api/posts/mood?term={term}
 | ----- | ---------------------- |
 | term  | 조회할 연도월 'yyyymm' |
 
-#### Response
+### Response
 
 ```json
 [
