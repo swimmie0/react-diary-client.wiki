@@ -1,4 +1,4 @@
-- [홈](https://github.com/swimme/react-diary-client/wiki)
+- [소개](https://github.com/swimme/react-diary-client/wiki)
 - [그라운드 룰](https://github.com/swimme/react-diary-client/wiki/Ground-Rule)
 - 프로젝트 기획
 - 인터페이스
