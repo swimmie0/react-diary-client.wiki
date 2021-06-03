@@ -38,7 +38,6 @@
 ```
 - common : FE 용 모듈, 인터페이스 등 
 - pages : 라우팅
-- public : 이미지 파일 등 static file
 - server : BE 
 - share : BE, FE 공통 모듈, 인터페이스
 - views : React 컴포넌트
