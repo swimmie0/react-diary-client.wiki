@@ -39,7 +39,7 @@
 - common : FE 용 모듈, 인터페이스 등 
 - pages : 라우팅
 - public : 이미지 파일 등 static file
-- server : BFF api 연동 로직
-- share : 공통 모듈, 인터페이스
+- server : BE 
+- share : BE, FE 공통 모듈, 인터페이스
 - views : React 컴포넌트
   - components : 공통 React 컴포넌트
