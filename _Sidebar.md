@@ -1,7 +1,7 @@
 - [소개](https://github.com/swimme/react-diary-client/wiki)
-- [그라운드 룰](https://github.com/swimme/react-diary-client/wiki/Ground-Rule)
 - 프로젝트 기획
 - 인터페이스
+- [그라운드 룰](https://github.com/swimme/react-diary-client/wiki/Ground-Rule)
 - [api 문서](https://github.com/swimme/react-diary-client/wiki/다이어리-api-문서)
 - [회의록](https://github.com/swimme/react-diary-client/wiki/회의록)
 - 기술 공유
