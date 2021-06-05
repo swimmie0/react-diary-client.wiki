@@ -17,34 +17,42 @@ GET /api/posts?page={page}
 ### Response
 
 ```json
-[
-  {
-    "id": 5,
-    "userId": 11,
-    "content": "오늘의 일기2",
-    "createdAt": "2021-05-17T15:43:35.000Z",
-    "moodId": 2,
-    "isCompleted": 1
-  },
-  {
-    "id": 1,
-    "userId": 11,
-    "content": "오늘의 일기",
-    "createdAt": "2021-05-17T15:43:35.000Z",
-    "moodId": 1,
-    "isCompleted": 1
-  }
-]
+{
+  "total": 2,
+  "posts": [
+    {
+      "id": 5,
+      "userId": 11,
+      "content": "오늘의 일기2",
+      "createdAt": "2021-05-17T15:43:35.000Z",
+      "moodId": 2,
+      "isCompleted": 1
+    },
+    {
+      "id": 1,
+      "userId": 11,
+      "content": "오늘의 일기",
+      "createdAt": "2021-05-17T15:43:35.000Z",
+      "moodId": 1,
+      "isCompleted": 1
+    }
+  ]
+}
+
 ```
+| Field       | Type    | Description   |
+| ----------- | ------- | ------------- |
+| total       | number  | 전체 다이어리 개수  |
+| posts       | array   | 해당 페이지의 다이어리 목록  |
 
 | Field       | Type    | Description        |
 | ----------- | ------- | ------------------ |
-| id          | number  | 다이어리 id        |
-| userId      | number  | 다이어리 작성자 id |
-| content     | string  | 내용               |
-| createdAt   | string  | 다이어리 작성날짜  |
-| moodId      | number  | 기분 테마 id       |
-| isCompleted | boolean | 최종제출 여부      |
+| post.id          | number  | 다이어리 id        |
+| post.userId      | number  | 다이어리 작성자 id |
+| post.content     | string  | 내용               |
+| post.createdAt   | string  | 다이어리 작성날짜  |
+| post.moodId      | number  | 기분 테마 id       |
+| post.isCompleted | boolean | 최종제출 여부      |
 
 <br></br>
 
