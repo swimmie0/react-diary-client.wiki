@@ -31,15 +31,16 @@
 ├─ server/
 ├─ share/
 │      interfaces/
-│      utils/
 ├─ views/
 │      components/
 
 ```
-- common : FE 용 모듈, 인터페이스 등 
+
+- common : 클라이언트용 함수
 - pages : 라우팅
-- server : BE 
-- share : BE, FE 공통 모듈, 인터페이스
+- public : 이미지 파일 등 static file
+- server : bff api 서버 로직
+- share : 공통 모듈, 인터페이스
 - views : React 컴포넌트
   - components : 공통 React 컴포넌트
 ## 기능
